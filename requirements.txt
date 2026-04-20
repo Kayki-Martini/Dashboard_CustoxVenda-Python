@@ -1,0 +1,6 @@
+dash>=2.18.1
+pandas>=2.2.2
+openpyxl>=3.1.5
+plotly>=5.24.1
+pyxlsb>=1.0.10
+xlrd>=2.0.1
